@@ -1,17 +1,19 @@
 ---
 title: "John Leland"
-subtitle: ""
+subtitle: "O when shall I see Jesus?"
 created_at: "2026-12-02"
-status: "draft"
+status: "confirmed"
 source_url:
 id:
 ---
 
 # John Leland
 
+_O when shall I see Jesus?_
+
 There are plenty of stories told about John Leland, the Baptist preacher, political theorist, and poet (author of “Evening Hymn” and “O when shall I see Jesus”) who raised ten children, lived to see the British colonies become the United States with a strong constitution, and participated in several widespread spiritual awakenings. The stories tend to crowd out more important aspects of his life, but they are just so much fun. So, let me tell you two.
 
-You may have heard about the “cheese notes” that were added to the 1911 _Original Sacred Harp_, also known as the James book. These were little tidbits of historical information added in the bottom margin of tunes. Some of them were even true. They are called “cheese notes” because of this annotation to BOUND FOR CANAAN (82), which uses a text by Leland:[^1]
+The first is well known to Sacred Harp singers. You have probably have heard about the “cheese notes” that were added to the 1911 _Original Sacred Harp_, also known as the James book. These were little tidbits of historical information added in the bottom margin of tunes. Some of them were even true. They are called “cheese notes” because of this annotation to BOUND FOR CANAAN (82), which uses a text by Leland:[^1]
 
 > The original name of this song was "Evening Song." Rev. John Leland was born in 1754 and died in 1844. He was a Baptist preacher. In 1801 he took a preaching tour from his home in Massachusetts to Washington with his Cheshire cheese, which made his name national on account of that trip. He wrote his own hymns. The farmers of Cheshire, for whom he was pastor, conceived the idea of sending the biggest cheese in America to President Jefferson. … Leland offered to go to Washington with an ox team with it and preach along the way, which he did The cheese weighed 1,450 pounds. He died with great hope of rest in the glory world.
 
@@ -27,125 +29,125 @@ Leland was a prolific, if plain, preacher, and often preached as an evangelist. 
 
 Two of his poems are used in _The Sacred Harp,_ in both the Denson and Cooper books. One is “Evening Hymn,” published as early as 1809:[^4]
 
-> The day is past and gone,
-> The evening shades appear;
-> O may we all remember well
+> The day is past and gone,  
+> The evening shades appear;  
+> O may we all remember well  
 > The night of death draws near.
-> 
-> We lay our garments by,
-> Upon our beds to rest;
-> So death will soon disrobe us all
+>
+> We lay our garments by,  
+> Upon our beds to rest;  
+> So death will soon disrobe us all  
 > Of what we’ve here possessed.
-> 
-> Lord, keep us all this night,
-> Secure from all our fears;
-> May angels guard us while we sleep,
+>
+> Lord, keep us all this night,  
+> Secure from all our fears;  
+> May angels guard us while we sleep,  
 > Till morning light appears.
-> 
-> And if we early rise,
-> And view th’ unwearied sun,
-> May we set out to win the prize
+>
+> And if we early rise,  
+> And view th’ unwearied sun,  
+> May we set out to win the prize  
 > And after glory run.
-> 
-> And when our days are past,
-> And we from time remove,
-> O may we in thy bosom rest, —
+>
+> And when our days are past,  
+> And we from time remove,  
+> O may we in thy bosom rest, —  
 > The bosom of thy love.
 
 The other is, “O when shall I see Jesus”:[^5]
 
-> O when shall I see Jesus,
-> And dwell with him above,
-> And drink the flowing fountains
-> Of everlasting love;
-> When shall I be delivered!
-> From this vain world of sin?
-> And with my blessed Jesus
+> O when shall I see Jesus,  
+> And dwell with him above,  
+> And drink the flowing fountains  
+> Of everlasting love;  
+> When shall I be delivered!  
+> From this vain world of sin?  
+> And with my blessed Jesus  
 > Drink endless pleasure in.
-> 
-> But now I am a soldier,
-> My Captain’s gone before,
-> He’s given me my orders,
-> And tells me not to fear;
-> And if I hold out faithful,
-> A crown of life he’ll give,
-> And all his valiant soldiers
+>
+> But now I am a soldier,  
+> My Captain’s gone before,  
+> He’s given me my orders,  
+> And tells me not to fear;  
+> And if I hold out faithful,  
+> A crown of life he’ll give,  
+> And all his valiant soldiers  
 > Eternal life shall have.
-> 
-> Through grace I am determined
-> To conquer though I die,
-> And then away to Jesus,
-> On wings of love I’ll fly;
-> Farewell to sin and sorrow!
-> I bid it all adieu,
-> And you my friends, be faithful,
+>
+> Through grace I am determined  
+> To conquer though I die,  
+> And then away to Jesus,  
+> On wings of love I’ll fly;  
+> Farewell to sin and sorrow!  
+> I bid it all adieu,  
+> And you my friends, be faithful,  
 > And on your way pursue.
-> 
-> And if you meet with troubles,
-> And trials on the way,
-> Then cast your cares on Jesus,
-> And don’t forget to pray;
-> Gird on the heav’nly armour
-> Of faith and hope and love;
-> And when your race is ended,
+>
+> And if you meet with troubles,  
+> And trials on the way,  
+> Then cast your cares on Jesus,  
+> And don’t forget to pray;  
+> Gird on the heav’nly armour  
+> Of faith and hope and love;  
+> And when your race is ended,  
 > You’ll reign with him above.
-> 
-> O do not be discouraged!
-> For Jesus is your friend,
-> And if you lack for knowledge,
-> He’ll not refuse to lend,
-> Neither will he upbraid you,
-> Though often you request,
-> He’ll give you grace to conquer,
+>
+> O do not be discouraged!  
+> For Jesus is your friend,  
+> And if you lack for knowledge,  
+> He’ll not refuse to lend,  
+> Neither will he upbraid you,  
+> Though often you request,  
+> He’ll give you grace to conquer,  
 > And take you up to rest.
 
 Leland was not a prolific hymn writer, but he did write other hymns.[^6] They could, perhaps, be used by tune composers looking to go beyond “Evening hymn” and “O when shall I see Jesus?” For example, Leland wrote an untitled doxology thanking God for all the things life brings us, both in weal and in woe. Here are three verses:
 
-> Blessed be God for all,
-> For all things here below,
-> For pain, and grief, and joy and thrall
+> Blessed be God for all,  
+> For all things here below,  
+> For pain, and grief, and joy and thrall  
 > To my advantage grow.
-> 
-> Blessed be God for friends,
-> Blessed be God for foes,
-> Blessed be God whose gracious ends
+>
+> Blessed be God for friends,  
+> Blessed be God for foes,  
+> Blessed be God whose gracious ends  
 > No finite creature knows.
-> 
-> Blessed be God for life,
-> Blessed be God for death,
-> Blessed be God for all he sends;
+>
+> Blessed be God for life,  
+> Blessed be God for death,  
+> Blessed be God for all he sends;  
 > I welcome all this faith.
 
 And I like these verses from “The Christian’s consolation”:
 
-> Come and taste, along with me,
-> Consolation running free,
-> From my Father’s glorious throne,
+> Come and taste, along with me,  
+> Consolation running free,  
+> From my Father’s glorious throne,  
 > Sweeter than the honeycomb.
-> 
-> Wherefore should I seek alone?
-> Two are better still than one;
-> More that come, of free good will,
+>
+> Wherefore should I seek alone?  
+> Two are better still than one;  
+> More that come, of free good will,  
 > Make the banquet sweeter still.
-> 
-> Saints in glory sing aloud,
-> To behold an heir of God,
-> Coming in at grace’s door,
+>
+> Saints in glory sing aloud,  
+> To behold an heir of God,  
+> Coming in at grace’s door,  
 > Making up the number more.
-> 
-> Goodness running like a stream
-> From the New Jerusalem,
-> By its constant breaking forth,
+>
+> Goodness running like a stream  
+> From the New Jerusalem,  
+> By its constant breaking forth,  
 > Sweetens earth and heaven both.
-> 
-> Heaven there, and heaven here,
-> Comforts everywhere appear,
-> This I boldly can declare,
+>
+> Heaven there, and heaven here,  
+> Comforts everywhere appear,  
+> This I boldly can declare,  
 > Since my soul receives a share.
 
 ## Champion of (some) liberties
 
-No sketch of Leland’s life is complete without mentioning his political importance. He opposed the proposed constitution partly because it did not adequately protect religious liberty, and it is likely that his letters to Washington and Madison played a role in the writing and adoption of the First Amendment’s establishment clause (“Congress shall make no law respecting an establishment of religion”). Remarkably, he understood that civil establishment of specific religions was a good thing neither for the civil government nor for the religion. He wrote, "Let Christianity stand upon its own basis, it is the greatest blessing that ever was among men; but incorporate it into the civil code and it becomes the mother of cruelties."[^7] In the same speech, he said, "Government should be so fixed that Pagans, Turks, Jews, and Christians should be equally protected in their rights.”
+No sketch of Leland’s life is complete without mentioning his political importance. He opposed the proposed U.S. constitution partly because it did not adequately protect religious liberty, and it is likely that his letters to Washington and Madison played a role in the writing and adoption of the First Amendment’s establishment clause (“Congress shall make no law respecting an establishment of religion”). Remarkably, he understood that civil establishment of specific religions was a good thing neither for the civil government nor for the religion. He wrote, "Let Christianity stand upon its own basis, it is the greatest blessing that ever was among men; but incorporate it into the civil code and it becomes the mother of cruelties."[^7] In the same speech, he said, "Government should be so fixed that Pagans, Turks, Jews, and Christians should be equally protected in their rights.”
 
 He opposed slavery throughout his life, and he recognized that it harmed both the enslaver and the enslaved:
 
