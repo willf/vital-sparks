@@ -27,7 +27,7 @@ What to do? Leland prayed for deliverance from the “evil spirit,” if that’
 
 Leland was a prolific, if plain, preacher, and often preached as an evangelist. I would guess that most evangelists would be glad to be involved in even one major revival movement during their ministry. Leland was involved in four major revivals in New England and Virginia, according to his the autobiographical section of his _Writings_.[^3] Briggs writes that he had “ten or twelve sermons” he commonly preached, almost always ending with the story of Jesus and Nicodemus in John 3 with its famous verse, “For God so loved the world, that he gave his only begotten Son, that that whosoever believeth in him should not perish, but have everlasting life.”
 
-Two of his poems are used in _The Sacred Harp,_ in both the Denson and Cooper books. One is “Evening Hymn,” published as early as 1809:[^4]
+Two of his poems are used in _The Sacred Harp,_ in both the Denson and Cooper books. One is “Evening Hymn,” published as early as 1790:[^4]
 
 > The day is past and gone,  
 > The evening shades appear;  
@@ -194,9 +194,9 @@ Two texts are used in the 2025 edition and the 2012 Cooper Book revision of _The
 
 [^3]: See _The Writings of the Late Elder John Leland, Including Some Events in His Life, Written by Himself, with Additional Sketches, &c._, ed. L. F. Greene (G. W. Wood, 1845), available on the Internet Archive at https://archive.org/details/writlateel00lela
 
-[^4]: From Green’s _Writings_.
+[^4]: In _A Collection of Sacred Ballads_ by Richard and Andrew Broadus; See https://archive.org/details/broaddus-sacred-ballads/page/n31/mode/1up .
 
-[^5]: From Richard Allen’s _A Collection of Spiritual Songs and Hymns: Selected from Various Authors_. Philadelphia: John Ormrod, 1801. https://hymnary.org/hymn/CSSH1801/XXXIX
+[^5]: In Richard Allen’s _A Collection of Spiritual Songs and Hymns: Selected from Various Authors_. Philadelphia: John Ormrod, 1801. https://hymnary.org/hymn/CSSH1801/XXXIX but earlier in Eleazar Clay's 1793 in _Hymns and Spiritual Songs, Selected from Several Approved Authors_. Thanks to Wade Kotter for a correct date!
 
 [^6]: Clark Kimberling, “John Leland and his hymns,” University of Evansville, 37–38, accessed December 2, 2026, https://faculty.evansville.edu/ck6/bstud/John_Leland_and_His_Hymns.pdf
 
