@@ -188,7 +188,7 @@ Two texts are used in the 2025 edition and the 2012 Cooper Book revision of _The
 
 ---
 
-[^1]: See Jesse P. Karlsberg’s essay, “John Leland and the mammoth cheese: _Original Sacred Harp_ historical notes, volume 2, cheese notes edition, https://jpkarlsberg.com/2014/11/19/john-leland-and-the-mammoth-cheese/
+[^1]: See Jesse P. Karlsberg’s essay, “John Leland and the mammoth cheese: _Original Sacred Harp_ historical notes, volume 2, cheese notes edition, https://jpkarlsberg.com/2014/11/19/john-leland-and-the-mammoth-cheese/ Wade Kotter also notes there is a biography of Leland that was recently published, entitled _John Leland: A Jeffersonian Baptist in Early America_ by Eric. C. Smith.
 
 [^2]: From William Buell Sprague, _Annals of the American Pulpit: Baptist_, 1860, pp. 174-184. Reported on the _Baptist History Homepage_, https://baptisthistoryhomepage.com/leland.john.annals.1860.html.
 
