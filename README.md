@@ -33,3 +33,16 @@ See [editing.md](editing.md) for the workflow and the [artificial intelligence p
 ## Reading locally
 
 Open the files in a text editor or Markdown previewer. No build step is required to read or edit the essays.
+
+## Running the website locally
+
+The site is built with [Eleventy](https://www.11ty.dev/) and published to GitHub Pages. Essays with `status: "draft"` are left out of the site; change the status to `confirmed` to publish one.
+
+```sh
+npm install   # first time only
+npm start     # dev server with live reload, usually at http://localhost:8080/
+```
+
+To build without the server, run `npm run build`; the output goes to `_site/`.
+
+The deployed site is served under `/vital-sparks/`, which the GitHub Actions workflow sets automatically. To test those paths locally, run `PATH_PREFIX=/vital-sparks/ npm start` and open `http://localhost:8080/vital-sparks/`.
